@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/DemonicEmperor/Leetcode/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/DemonicEmperor/Leetcode/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/DemonicEmperor/Leetcode/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/DemonicEmperor/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/DemonicEmperor/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/DemonicEmperor/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/DemonicEmperor/Leetcode/tree/master/0242-valid-anagram) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DemonicEmperor/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/DemonicEmperor/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/DemonicEmperor/Leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0131-palindrome-partitioning](https://github.com/DemonicEmperor/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/DemonicEmperor/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0213-house-robber-ii](https://github.com/DemonicEmperor/Leetcode/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/DemonicEmperor/Leetcode/tree/master/0300-longest-increasing-subsequence) |
@@ -687,6 +689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/DemonicEmperor/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/DemonicEmperor/Leetcode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/DemonicEmperor/Leetcode/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/DemonicEmperor/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/DemonicEmperor/Leetcode/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/DemonicEmperor/Leetcode/tree/master/0494-target-sum) |
 ## Combinatorics
