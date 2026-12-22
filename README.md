@@ -449,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/DemonicEmperor/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/DemonicEmperor/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/DemonicEmperor/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [1971-find-if-path-exists-in-graph](https://github.com/DemonicEmperor/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2793-count-the-number-of-complete-components](https://github.com/DemonicEmperor/Leetcode/tree/master/2793-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
@@ -457,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/DemonicEmperor/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/DemonicEmperor/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/DemonicEmperor/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [1971-find-if-path-exists-in-graph](https://github.com/DemonicEmperor/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2793-count-the-number-of-complete-components](https://github.com/DemonicEmperor/Leetcode/tree/master/2793-count-the-number-of-complete-components) |
 ## Union Find
 |  |
@@ -724,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/DemonicEmperor/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [1971-find-if-path-exists-in-graph](https://github.com/DemonicEmperor/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |
 | ------- |
@@ -758,4 +761,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/DemonicEmperor/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/DemonicEmperor/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
