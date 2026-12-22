@@ -15,7 +15,7 @@ class Solution {
         }
 
         Stack<Integer> stack = new Stack<>();
-        boolean[] visited = new boolean[n+1];
+        boolean[] visited = new boolean[n];
         stack.push(source);
         while (!stack.isEmpty()) {
             int node = stack.pop();
