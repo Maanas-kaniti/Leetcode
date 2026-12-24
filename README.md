@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/DemonicEmperor/Leetcode/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/DemonicEmperor/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/DemonicEmperor/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/DemonicEmperor/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/DemonicEmperor/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2126-destroying-asteroids](https://github.com/DemonicEmperor/Leetcode/tree/master/2126-destroying-asteroids) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/DemonicEmperor/Leetcode/tree/master/2137-final-value-of-variable-after-performing-operations) |
@@ -457,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/DemonicEmperor/Leetcode/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/DemonicEmperor/Leetcode/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/DemonicEmperor/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/DemonicEmperor/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2793-count-the-number-of-complete-components](https://github.com/DemonicEmperor/Leetcode/tree/master/2793-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
@@ -470,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/DemonicEmperor/Leetcode/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/DemonicEmperor/Leetcode/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/DemonicEmperor/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/DemonicEmperor/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2793-count-the-number-of-complete-components](https://github.com/DemonicEmperor/Leetcode/tree/master/2793-count-the-number-of-complete-components) |
 ## Union Find
 |  |
@@ -555,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/DemonicEmperor/Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/DemonicEmperor/Leetcode/tree/master/0733-flood-fill) |
 | [1901-find-a-peak-element-ii](https://github.com/DemonicEmperor/Leetcode/tree/master/1901-find-a-peak-element-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/DemonicEmperor/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3748-sort-matrix-by-diagonals](https://github.com/DemonicEmperor/Leetcode/tree/master/3748-sort-matrix-by-diagonals) |
 ## Design
 |  |
