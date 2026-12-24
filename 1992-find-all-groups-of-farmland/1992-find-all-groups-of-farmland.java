@@ -3,21 +3,20 @@ class Solution {
         int m = land.length;
         int n = land[0].length;
         if (i < 0 || i >= m)
-            return ;
+            return;
         if (j < 0 || j >= n)
-            return ;
-        if(land[i][j]!=1) return;
+            return;
+        if (land[i][j] != 1)
+            return;
         if (land[i][j] == 1) {
             land[i][j] = -1;
-            if (i > arr[0] || j > arr[1]) {
-                arr[0] = i;
-                arr[1] = j;
-            }
+            arr[0] = Math.max(arr[0], i);
+            arr[1] = Math.max(arr[1], j);
         }
-        dfs(land , i+1 , j , arr);
-        dfs(land , i-1 , j , arr);
-        dfs(land , i , j-1 , arr);
-        dfs(land , i , j+1 , arr);
+        dfs(land, i + 1, j, arr);
+        dfs(land, i - 1, j, arr);
+        dfs(land, i, j - 1, arr);
+        dfs(land, i, j + 1, arr);
 
     }
 
@@ -29,13 +28,13 @@ class Solution {
                     int[] arr = new int[4];
                     arr[0] = i;
                     arr[1] = j;
-                    
-                    int[] r =new int[2];
+
+                    int[] r = new int[2];
                     r[0] = i;
                     r[1] = j;
                     dfs(land, i, j, r);
                     arr[2] = r[0];
-                    arr[3] = r[1]; 
+                    arr[3] = r[1];
                     res.add(arr);
                 }
             }
